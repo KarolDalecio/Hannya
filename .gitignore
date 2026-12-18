@@ -1,0 +1,15 @@
+*.class
+build/
+out/
+bin/
+.idea/
+.vscode/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+captures/
+frames/
+saida/
+*.hprof
+!HANNYA.jar
